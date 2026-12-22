@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAIFit – Hôm nay chưa fit. Mai sẽ fit.</title>
+  <meta name="description" content="MAIFit đang tạm ngưng để chuyển sang máy chủ mới. Sẽ sớm mở lại.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#121317">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MAIFit">
+  <meta property="og:title" content="MAIFit – Hôm nay chưa fit. Mai sẽ fit.">
+  <meta property="og:description" content="MAIFit đang tạm ngưng để chuyển sang máy chủ mới. Sẽ sớm mở lại.">
+  <meta property="og:image" content="https://maifit.gnaspham1218.dev/og-image.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/oswald@5/700.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro@5/400.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/be-vietnam-pro@5/600.css">
+  <style>
+    :root {
+      --ground: #121317; --surface: #1C1E24; --line: #2C2F37;
+      --ink: #F2F2EE; --muted: #9BA1AE; --accent: #2B6CF6; --link: #7EA6FF; --gold: #F2B33D;
+    }
+    @media (prefers-color-scheme: light) {
+      :root { --ground: #F3F4F6; --surface: #FFFFFF; --line: #E1E3E8; --ink: #16181D; --muted: #5A606C; --link: #1E4FD8; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+      background: var(--ground); color: var(--ink);
+      font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+    }
+    main {
+      width: 100%; max-width: 560px; background: var(--surface);
+      border: 1px solid var(--line); border-radius: 24px; padding: 40px 32px;
+    }
+    .logo { display: flex; align-items: center; gap: 14px; }
+    .mark { width: 44px; height: 44px; flex: none; }
+    .wordmark { display: inline-flex; align-items: baseline; font-family: Oswald, "Be Vietnam Pro", sans-serif; font-weight: 700; font-size: 28px; line-height: 1; letter-spacing: 0.04em; color: var(--ink); }
+    .wordmark svg { height: 1.3em; width: auto; margin-right: 0.04em; align-self: baseline; flex: none; }
+    .wordmark .ai { color: var(--accent); }
+    h1 { font-family: Oswald, "Be Vietnam Pro", sans-serif; font-weight: 700; letter-spacing: 0.01em; font-size: 32px; line-height: 1.25; margin: 28px 0 12px; }
+    h1 span { color: var(--accent); }
+    p { margin: 0 0 14px; color: var(--muted); }
+    p strong { color: var(--ink); }
+    .status {
+      display: flex; align-items: center; gap: 10px; margin: 24px 0;
+      padding: 14px 16px; border-radius: 14px; border: 1px solid var(--line);
+      font-size: 15px; color: var(--ink);
+    }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--gold); flex: none; animation: pulse 1.6s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px;
+      border-radius: 12px; font-weight: 600; text-decoration: none;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-secondary { border: 1px solid var(--line); color: var(--ink); }
+    .btn:hover { opacity: 0.88; }
+    footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="logo">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs>
+          <clipPath id="m1-base"><rect width="64" height="50"/></clipPath>
+          <mask id="m1-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+            <rect width="64" height="64" fill="#fff"/>
+            <polyline points="6.6,56 23,27 32,40 41,27 57.4,56" fill="none" stroke="#000" stroke-width="11.5" stroke-miterlimit="10"/>
+          </mask>
+        </defs>
+        <rect width="64" height="64" rx="14" fill="#2B6CF6"/>
+        <circle cx="36" cy="26" r="10" fill="#F2B33D" mask="url(#m1-gap)"/>
+        <polyline points="6.6,56 23,27 32,40 41,27 57.4,56" fill="none" stroke="#fff" stroke-width="7" stroke-miterlimit="10" clip-path="url(#m1-base)"/>
+      </svg>
+      <span class="wordmark" aria-label="MAIFit">
+        <svg viewBox="5 13 54 37" aria-hidden="true">
+          <defs>
+            <clipPath id="m2-base"><rect width="64" height="50"/></clipPath>
+            <mask id="m2-gap" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+              <rect width="64" height="64" fill="#fff"/>
+              <polyline points="6.6,56 23,27 32,40 41,27 57.4,56" fill="none" stroke="#000" stroke-width="11.5" stroke-miterlimit="10"/>
+            </mask>
+          </defs>
+          <circle cx="36" cy="26" r="10" fill="#F2B33D" mask="url(#m2-gap)"/>
+          <polyline points="6.6,56 23,27 32,40 41,27 57.4,56" fill="none" stroke="currentColor" stroke-width="7" stroke-miterlimit="10" clip-path="url(#m2-base)"/>
+        </svg>
+        <span aria-hidden="true"><span class="ai">AI</span>Fit</span>
+      </span>
+    </div>
+
+    <h1>Hôm nay server chưa fit.<br><span>Mai</span> sẽ fit.</h1>
+
+    <p>MAIFit đang <strong>tạm ngưng hoạt động</strong> vì mình hết tiền gia hạn VPS :D</p>
+    <p>Sang đang chuyển app sang máy chủ mới trên Oracle Cloud để mở lại sớm nhất cho mọi người. Dữ liệu của bạn (tài khoản, bữa ăn, lịch sử tập) <strong>đã được sao lưu đầy đủ</strong> và sẽ quay lại nguyên vẹn.</p>
+
+    <div class="status" role="status">
+      <span class="dot" aria-hidden="true"></span>
+      Đang chờ máy chủ mới. Cảm ơn bạn đã kiên nhẫn!
+    </div>
+
+    <div class="links">
+      <a class="btn btn-primary" href="https://github.com/GnasPham1218/maifit" rel="noopener">Xem mã nguồn trên GitHub</a>
+    </div>
+
+    <footer>MAIFit · My AI Fit · maifit.gnaspham1218.dev</footer>
+  </main>
+</body>
+</html>
